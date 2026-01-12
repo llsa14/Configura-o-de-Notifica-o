@@ -1,0 +1,320 @@
+/* --- VARIAVEIS GERAIS (Sua Configuração) --- */
+:root {
+    --primary-color: #004060;   /* Azul Escuro Principal */
+    --primary-hover: #003049;   /* Azul Mais Escuro para Hover */
+    --bg-body: #f5f7fa;         /* Fundo da Página */
+    --white: #ffffff;           /* Branco */
+    --text-dark: #333333;       /* Texto Escuro */
+    --text-gray: #666666;       /* Texto Cinza / Ícones */
+    --border-color: #e0e0e0;    /* Bordas de Containers */
+    --border-btn: #888888;      /* Detalhes secundários */
+}
+
+/* Reset Geral */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--bg-body);
+    color: var(--text-dark);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- HEADER / TOPO --- */
+.top-bar {
+    background-color: var(--white);
+    border-bottom: 1px solid var(--border-color);
+    padding: 0 30px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Área Esquerda (Logos) */
+.logo-area {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.softex-logo {
+    height: 55px; /* Tamanho do logo mantido */
+    width: auto;
+    object-fit: contain;
+}
+
+.brand-separator {
+    width: 1px;
+    height: 45px;
+    background-color: var(--border-color);
+    margin: 0 20px;
+}
+
+/* Marca MC */
+.app-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.mc-icon-circle {
+    width: 42px;
+    height: 42px;
+    background-color: var(--primary-color); /* Usa sua cor primária */
+    color: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.1rem;
+    position: relative;
+    letter-spacing: -1px;
+}
+
+.bubble-overlay {
+    position: absolute;
+    bottom: 0;
+    right: -2px;
+    background-color: #3b82f6; /* Mantive um azul vibrante para destaque, ou use var(--primary-hover) */
+    color: var(--white);
+    font-size: 0.5rem;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--white);
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 1.2;
+}
+
+.brand-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1a1a1a; /* Quase preto para título */
+}
+
+.brand-subtitle {
+    font-size: 0.75rem;
+    color: var(--text-gray);
+    font-weight: 400;
+}
+
+/* --- NAV DIREITA (Sua Nova Configuração) --- */
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--text-gray);
+    font-size: 0.9rem;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+
+.nav-link i {
+    font-size: 1rem;
+    color: var(--text-gray);
+}
+
+/* Hover nos Links */
+.nav-link:hover {
+    color: var(--primary-color);
+    background-color: #eff3f5; /* Um cinza muito leve para hover */
+}
+
+.nav-link:hover i {
+    color: var(--primary-color);
+}
+
+/* Divisória e Ícones */
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-left: 10px;
+    padding-left: 20px;
+    border-left: 1px solid var(--border-color);
+    height: 32px;
+}
+
+.icon-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    color: var(--text-gray);
+    font-size: 1.1rem;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.icon-btn:hover {
+    color: var(--primary-color);
+    background-color: #eff3f5;
+}
+
+/* --- LAYOUT GERAL --- */
+.layout-container {
+    display: flex;
+    max-width: 1250px;
+    width: 100%;
+    margin: 40px auto;
+    padding: 0 20px;
+    gap: 30px;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 260px;
+    flex-shrink: 0;
+}
+
+.sidebar-card {
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 25px 15px;
+}
+
+.sidebar-card h3 {
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+    padding-left: 10px;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.sidebar ul { list-style: none; }
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 15px;
+    text-decoration: none;
+    color: var(--text-gray);
+    border-radius: 8px;
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+    transition: background-color 0.2s;
+}
+
+.menu-item:hover {
+    background-color: #eff3f5;
+    color: var(--primary-color);
+}
+
+/* Menu Ativo */
+.menu-item.active {
+    background-color: var(--primary-color);
+    color: var(--white);
+    font-weight: 500;
+}
+
+/* Conteúdo Principal */
+.content-area { flex: 1; }
+
+.content-card {
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 40px;
+}
+
+.card-header { margin-bottom: 30px; }
+
+.card-header h1 { 
+    font-size: 1.5rem; 
+    margin-bottom: 5px; 
+    color: var(--text-dark);
+}
+
+.card-header p { 
+    color: var(--text-gray); 
+    font-size: 0.95rem; 
+}
+
+/* Checkboxes */
+.option-box {
+    display: flex;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+.option-box:hover {
+    border-color: var(--border-btn);
+}
+
+.checkbox-wrapper { 
+    margin-right: 15px; 
+    padding-top: 2px; 
+}
+
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--primary-color); /* Checkbox fica azul escuro */
+    cursor: pointer;
+}
+
+.text-wrapper strong { 
+    display: block; 
+    margin-bottom: 4px; 
+    color: var(--text-dark);
+}
+
+.text-wrapper p { 
+    color: var(--text-gray); 
+    font-size: 0.85rem; 
+}
+
+/* Botão Salvar */
+.btn-save {
+    margin-top: 20px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+    transition: background-color 0.2s;
+}
+
+.btn-save:hover {
+    background-color: var(--primary-hover);
+}

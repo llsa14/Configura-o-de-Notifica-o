@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configurações - Mensagens Cooperativa</title>
+    <!-- FontAwesome v6 (Essencial para fa-solid e fa-regular funcionarem) -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="top-bar">
+        
+        <!-- Lado Esquerdo: Logos (Softex + MC) -->
+        <div class="logo-area">
+            <img src="softex-logo.png" alt="Softex Recife" class="softex-logo">
+            <div class="brand-separator"></div>
+            <div class="app-brand">
+                <div class="mc-icon-circle">
+                    MC
+                    <div class="bubble-overlay"><i class="fas fa-comment-alt"></i></div>
+                </div>
+                <div class="brand-text">
+                    <h1 class="brand-title">Mensagens Cooperativa</h1>
+                    <span class="brand-subtitle">Comunicação Acadêmica</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lado Direito: SUA NOVA CONFIGURAÇÃO -->
+        <nav class="navbar-right">
+            <a href="#" class="nav-link"><i class="fa-solid fa-border-all"></i> <span class="link-text">Dashboard</span></a>
+            <a href="#" class="nav-link"><i class="fa-regular fa-paper-plane"></i> <span class="link-text">Nova Campanha</span></a>
+            <a href="#" class="nav-link"><i class="fa-solid fa-users"></i> <span class="link-text">Gerenciar Contatos</span></a>
+            
+            <div class="nav-icons">
+                <button class="icon-btn"><i class="fa-solid fa-cog"></i></button>
+                <button class="icon-btn"><i class="fa-regular fa-circle-question"></i></button>
+                <button class="icon-btn"><i class="fa-solid fa-arrow-right-from-bracket"></i></button>
+            </div>
+        </nav>
+
+    </header>
+
+    <!-- Layout Principal -->
+    <div class="layout-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-card">
+                <h3>Menu</h3>
+                <ul>
+                    <li><a href="#" class="menu-item"><i class="far fa-user"></i> Perfil</a></li>
+                    <li><a href="#" class="menu-item"><i class="far fa-clock"></i> Preferências de Envio</a></li>
+                    <li><a href="#" class="menu-item active"><i class="far fa-bell"></i> Notificações</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Conteúdo -->
+        <main class="content-area">
+            <div class="content-card">
+                <div class="card-header">
+                    <h1>Notificações</h1>
+                    <p>Escolha quais notificações você deseja receber</p>
+                </div>
+                <form id="notificationForm">
+                    <label class="option-box">
+                        <div class="checkbox-wrapper"><input type="checkbox" id="emailNotif" checked></div>
+                        <div class="text-wrapper">
+                            <strong>Notificações por E-mail</strong>
+                            <p>Receba resumos diários das campanhas enviadas</p>
+                        </div>
+                    </label>
+                    <label class="option-box">
+                        <div class="checkbox-wrapper"><input type="checkbox" id="campaignAlert" checked></div>
+                        <div class="text-wrapper">
+                            <strong>Alertas de Campanha</strong>
+                            <p>Seja notificado quando uma campanha for iniciada ou concluída</p>
+                        </div>
+                    </label>
+                    <label class="option-box">
+                        <div class="checkbox-wrapper"><input type="checkbox" id="deliveryReport"></div>
+                        <div class="text-wrapper">
+                            <strong>Relatórios de Entrega</strong>
+                            <p>Receba relatórios detalhados sobre taxa de entrega das mensagens</p>
+                        </div>
+                    </label>
+                    <button type="submit" class="btn-save"><i class="fas fa-save"></i> Salvar Notificações</button>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
